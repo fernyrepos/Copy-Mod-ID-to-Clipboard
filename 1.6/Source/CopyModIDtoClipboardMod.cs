@@ -11,7 +11,7 @@ namespace CopyModIDtoClipboard
 	{
 		public CopyModIDtoClipboardMod(ModContentPack pack) : base(pack)
 		{
-			new Harmony("CopyModIDtoClipboardMod").PatchAll();
+			new Harmony("CopyModIDtoClipboardMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
 		}
 	}
 	

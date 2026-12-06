@@ -4,25 +4,25 @@
     <RestoreSuccess Condition=" '$(RestoreSuccess)' == '' ">True</RestoreSuccess>
     <RestoreTool Condition=" '$(RestoreTool)' == '' ">NuGet</RestoreTool>
     <ProjectAssetsFile Condition=" '$(ProjectAssetsFile)' == '' ">$(MSBuildThisFileDirectory)project.assets.json</ProjectAssetsFile>
-    <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">$(UserProfile)\.nuget\packages\</NuGetPackageRoot>
-    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\Vova\.nuget\packages\</NuGetPackageFolders>
+    <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">/Users/ferny/.nuget/packages/</NuGetPackageRoot>
+    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">/Users/ferny/.nuget/packages/</NuGetPackageFolders>
     <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>
-    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">6.12.2</NuGetToolVersion>
+    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">7.0.0</NuGetToolVersion>
   </PropertyGroup>
   <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <SourceRoot Include="C:\Users\Vova\.nuget\packages\" />
+    <SourceRoot Include="/Users/ferny/.nuget/packages/" />
   </ItemGroup>
   <ItemGroup Condition=" '$(Language)' == 'C#' AND '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Compile Include="$(NuGetPackageRoot)krafs.publicizer\2.2.1\contentfiles\cs\any\Publicizer\IgnoresAccessChecksToAttribute.cs" Condition="Exists('$(NuGetPackageRoot)krafs.publicizer\2.2.1\contentfiles\cs\any\Publicizer\IgnoresAccessChecksToAttribute.cs')">
+    <Compile Include="$(NuGetPackageRoot)krafs.publicizer/2.3.2/contentfiles/cs/any/Publicizer/IgnoresAccessChecksToAttribute.cs" Condition="Exists('$(NuGetPackageRoot)krafs.publicizer/2.3.2/contentfiles/cs/any/Publicizer/IgnoresAccessChecksToAttribute.cs')">
       <NuGetPackageId>Krafs.Publicizer</NuGetPackageId>
-      <NuGetPackageVersion>2.2.1</NuGetPackageVersion>
+      <NuGetPackageVersion>2.3.2</NuGetPackageVersion>
       <NuGetItemType>Compile</NuGetItemType>
       <Pack>false</Pack>
       <Private>False</Private>
-      <Link>Publicizer\IgnoresAccessChecksToAttribute.cs</Link>
+      <Link>Publicizer/IgnoresAccessChecksToAttribute.cs</Link>
     </Compile>
   </ItemGroup>
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Import Project="$(NuGetPackageRoot)krafs.publicizer\2.2.1\build\Krafs.Publicizer.props" Condition="Exists('$(NuGetPackageRoot)krafs.publicizer\2.2.1\build\Krafs.Publicizer.props')" />
+    <Import Project="$(NuGetPackageRoot)krafs.publicizer/2.3.2/build/Krafs.Publicizer.props" Condition="Exists('$(NuGetPackageRoot)krafs.publicizer/2.3.2/build/Krafs.Publicizer.props')" />
   </ImportGroup>
 </Project>

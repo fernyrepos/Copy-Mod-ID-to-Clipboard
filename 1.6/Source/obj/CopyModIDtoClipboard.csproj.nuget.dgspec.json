@@ -1,31 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Copy Mod-ID to Clipboard\\1.5\\Source\\CopyModIDtoClipboard.csproj": {}
+    "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Copy-Mod-ID-to-Clipboard/1.6/Source/CopyModIDtoClipboard.csproj": {}
   },
   "projects": {
-    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Copy Mod-ID to Clipboard\\1.5\\Source\\CopyModIDtoClipboard.csproj": {
+    "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Copy-Mod-ID-to-Clipboard/1.6/Source/CopyModIDtoClipboard.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Copy Mod-ID to Clipboard\\1.5\\Source\\CopyModIDtoClipboard.csproj",
+        "projectUniqueName": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Copy-Mod-ID-to-Clipboard/1.6/Source/CopyModIDtoClipboard.csproj",
         "projectName": "CopyModIDtoClipboard",
-        "projectPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Copy Mod-ID to Clipboard\\1.5\\Source\\CopyModIDtoClipboard.csproj",
-        "packagesPath": "C:\\Users\\Vova\\.nuget\\packages\\",
-        "outputPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Copy Mod-ID to Clipboard\\1.5\\Source\\obj\\",
+        "projectPath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Copy-Mod-ID-to-Clipboard/1.6/Source/CopyModIDtoClipboard.csproj",
+        "packagesPath": "/Users/ferny/.nuget/packages/",
+        "outputPath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Copy-Mod-ID-to-Clipboard/1.6/Source/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Vova\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/ferny/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net48"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net48": {
+            "framework": "net48",
             "targetAlias": "net48",
             "projectReferences": {}
           }
@@ -40,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net48": {
+          "framework": "net48",
           "targetAlias": "net48",
           "dependencies": {
             "Krafs.Publicizer": {
@@ -60,9 +60,15 @@
               "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "target": "Package",
               "version": "[2.3.*, )"
+            },
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.400/RuntimeIdentifierGraph.json"
         }
       }
     }

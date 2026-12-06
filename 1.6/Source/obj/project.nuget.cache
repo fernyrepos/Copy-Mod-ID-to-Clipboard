@@ -1,12 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "Zs1mcpi9MCI=",
+  "dgSpecHash": "FvhfQKvFaqs=",
   "success": true,
-  "projectFilePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Copy Mod-ID to Clipboard\\1.5\\Source\\CopyModIDtoClipboard.csproj",
+  "projectFilePath": "/Users/ferny/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Copy-Mod-ID-to-Clipboard/1.6/Source/CopyModIDtoClipboard.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Vova\\.nuget\\packages\\krafs.publicizer\\2.2.1\\krafs.publicizer.2.2.1.nupkg.sha512",
-    "C:\\Users\\Vova\\.nuget\\packages\\krafs.rimworld.ref\\1.5.4297\\krafs.rimworld.ref.1.5.4297.nupkg.sha512",
-    "C:\\Users\\Vova\\.nuget\\packages\\lib.harmony\\2.3.3\\lib.harmony.2.3.3.nupkg.sha512"
+    "/Users/ferny/.nuget/packages/krafs.publicizer/2.3.2/krafs.publicizer.2.3.2.nupkg.sha512",
+    "/Users/ferny/.nuget/packages/krafs.rimworld.ref/1.5.4409/krafs.rimworld.ref.1.5.4409.nupkg.sha512",
+    "/Users/ferny/.nuget/packages/lib.harmony/2.3.6/lib.harmony.2.3.6.nupkg.sha512",
+    "/Users/ferny/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "/Users/ferny/.nuget/packages/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
   ],
   "logs": []
 }
